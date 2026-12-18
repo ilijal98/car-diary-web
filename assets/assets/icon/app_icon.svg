@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#3D5A80"/>
+  <g transform="translate(256 256) scale(0.74) translate(-256 -256)">
+  <!-- car, front view -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-linejoin="round">
+    <path d="M178 150 L334 150 L370 232 L142 232 Z" stroke-width="22"/>
+    <rect x="112" y="222" width="288" height="104" rx="34" stroke-width="0"/>
+    <rect x="132" y="310" width="56" height="52" rx="14" stroke-width="0"/>
+    <rect x="324" y="310" width="56" height="52" rx="14" stroke-width="0"/>
+  </g>
+  <path d="M192 168 L320 168 L344 222 L168 222 Z" fill="#3D5A80"/>
+  <circle cx="164" cy="268" r="19" fill="#3D5A80"/>
+  <circle cx="348" cy="268" r="19" fill="#3D5A80"/>
+  <rect x="214" y="256" width="84" height="22" rx="11" fill="#3D5A80"/>
+  <!-- wrench badge -->
+  <circle cx="372" cy="372" r="84" fill="#3D5A80"/>
+  <circle cx="372" cy="372" r="70" fill="#F2A541"/>
+  <g transform="translate(372 372) rotate(-45)" fill="#FFFFFF">
+    <rect x="-14" y="-11" width="66" height="22" rx="11"/>
+    <circle cx="-26" cy="0" r="30"/>
+    <rect x="-60" y="-11" width="34" height="22" fill="#F2A541"/>
+  </g>
+  </g>
+</svg>
